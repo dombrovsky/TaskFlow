@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8' />
+<title>TaskFlow.Benchmarks.MiddlewareBenchmarks-20261123-145449</title>
+
+<style type="text/css">
+	table { border-collapse: collapse; display: block; width: 100%; overflow: auto; }
+	td, th { padding: 6px 13px; border: 1px solid #ddd; text-align: right; }
+	tr { background-color: #fff; border-top: 1px solid #ccc; }
+	tr:nth-child(even) { background: #f8f8f8; }
+</style>
+</head>
+<body>
+<pre><code>
+BenchmarkDotNet v0.15.8, Linux Ubuntu 24.04.5 LTS (Noble Numbat)
+Intel Xeon 6975P-C 3.21GHz, 1 CPU, 4 logical and 2 physical cores
+.NET SDK 10.0.100
+  [Host]     : .NET 10.0.0 (10.0.0, 10.0.25.52411), X64 RyuJIT x86-64-v4
+  Job-YZJABG : .NET 10.0.0 (10.0.0, 10.0.25.52411), X64 RyuJIT x86-64-v4
+</code></pre>
+<pre><code>IterationCount=8  LaunchCount=1  WarmupCount=3  
+</code></pre>
+
+<table>
+<thead><tr><th>Method      </th><th>Layers</th><th>Mean</th><th>Error</th><th>StdDev</th><th>Op/s</th><th>Gen0</th><th>Allocated</th>
+</tr>
+</thead><tbody><tr><td>PipelineCompletion</td><td>0</td><td>1.178 &mu;s</td><td>0.0242 &mu;s</td><td>0.0127 &mu;s</td><td>848,711.0</td><td>0.0057</td><td>513 B</td>
+</tr><tr><td>PipelineCompletion</td><td>1</td><td>2.240 &mu;s</td><td>0.0270 &mu;s</td><td>0.0141 &mu;s</td><td>446,402.6</td><td>0.0191</td><td>1605 B</td>
+</tr><tr><td>PipelineCompletion</td><td>2</td><td>2.349 &mu;s</td><td>0.0448 &mu;s</td><td>0.0199 &mu;s</td><td>425,674.9</td><td>0.0229</td><td>2111 B</td>
+</tr><tr><td>PipelineCompletion</td><td>4</td><td>2.835 &mu;s</td><td>0.1081 &mu;s</td><td>0.0480 &mu;s</td><td>352,756.8</td><td>0.0305</td><td>3120 B</td>
+</tr><tr><td>PipelineCompletion</td><td>8</td><td>3.540 &mu;s</td><td>0.0995 &mu;s</td><td>0.0521 &mu;s</td><td>282,500.8</td><td>0.0610</td><td>5136 B</td>
+</tr></tbody></table>
+</body>
+</html>
